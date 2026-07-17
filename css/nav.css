@@ -1,13 +1,10 @@
-.nav-bar .list-nav{
+.list-nav {
     background-color: #ebe5e5;
     display: flex;
     padding: 0.8rem 1rem;
     margin: 0;
     list-style: none;
-    position: fixed;
     width: 100%;
-    top: 0;
-    z-index: 1000;
 }
 
 .nav-bar a{
@@ -25,7 +22,15 @@
 
 }
 
-nav a.link-nav::after {
+.header {
+    position: sticky;  
+    top: 0;           
+    width: 100%;      
+    z-index: 1000; 
+}
+
+
+.link-nav::after {
   content: '';           
   position: absolute;
   left: 0;
@@ -37,19 +42,19 @@ nav a.link-nav::after {
   transition: transform 0.3s ease;
 }
 
-nav a:hover{
+.link-nav:hover{
     color: #000;
 }
 
-nav a.link-nav:hover::after {
+.link-nav:hover::after {
   transform: scaleX(1);  
 }
 
-nav li.right{
+.right{
     margin-right: auto;
 }
 
-nav li a.link-name{
+.link-name{
     font-family: monospace;
     font-size: 1rem;
     font-weight:normal;

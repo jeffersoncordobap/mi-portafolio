@@ -4,21 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jefferson Cordoba</title>
+    <link rel="stylesheet" href="css/variables.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/nav.css">
-    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/hero.css">
     <link rel="stylesheet" href="css/about.css">
     <link rel="stylesheet" href="css/education.css">
     <link rel="stylesheet" href="css/projects.css">
     <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header>
+    <header class="header">
         <nav class="nav-bar">
             <ul class="list-nav">
-                <li class="right"><a href="#presentation-start" class="link-name">JEFFERSON CORDOBA</a></li>
-                <li><a class="link-nav" href="#presentation-start">Inicio</a></li>
-                <li><a class="link-nav" href="#about">Sobre mi</a></li>        
+                <li class="right"><a href="#hero" class="link-name">JEFFERSON CORDOBA</a></li>
+                <li><a class="link-nav" href="#hero">Inicio</a></li>
+                <li><a class="link-nav" href="#about">Sobre mi</a></li>         
                 <li><a class="link-nav" href="#skills">Habilidades</a></li>           
                 <li><a class="link-nav" href="#formation">Formación</a></li>
                 <li><a class="link-nav" href="#projects">Proyectos</a></li>
@@ -28,12 +33,44 @@
     </header>
 
     <main class="content">
-    <section id="presentation-start"></section>
-    <section id="about"></section>
-    <section id="skills"></section>
-    <section id="formation"></section>
-    <section id="projects"></section>
-    <section id="contact"></section>
+        <section id="hero" class="hero">
+            <div class="hero__content">
+                <div class="hero__content-text">
+                    <p class="hero__subtitle">DESARROLLADOR DE SOFTWARE</p>
+                    <h1 class="hero__title">Hola, soy <span class="hero__name">Jefferson </span>Cordoba.</h1>
+                    <p class="hero__description">Construyo software que resuelve problemas reales — aplicaciones web, de escritorio y móviles con Python, Django y más.</p>
+                    <p class="hero__location"><i class="hero__location-icon fa-solid fa-location-dot"></i> Pasto, Nariño · Colombia <span class="hero__available">· Disponible·2026</span></p>
+                    
+                </div>
+                <div class="hero__content-buttons">
+                    <a class="hero__btn hero__btn-projects" href="#projects">Ver mis proyectos</a>
+                    <a class="hero__btn hero__btn-cv" href="assets/CV_Jefferson_Cordoba_Software_Developer.pdf" target="_blank">Descargar CV</a>
+                    <a class="hero__btn hero__btn-github" href="https://github.com/jeffersoncordobap" target="_blank"><i class="fa-brands fa-github"></i></a>
+                    <a class="hero__btn hero__btn-linkedin" href="https://www.linkedin.com/in/jeffersoncordoba/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                </div>   
+            </div>
+
+            <div class="hero__content-photo">
+                <img class="hero__photo" src="img/foto.jpg" alt="Jefferson Cordoba">
+            </div>
+
+            <div class="hero__content-about">
+                <p>Estudiante de Ingeniería de Sistemas en la Universidad de Nariño, con proyectos reales. Me apasiona crear tecnología que tenga impacto tangible en las personas.</p>
+                
+                <ul class="hero__list-years">
+                    <li><span class="hero__number">3+</span> Proyectos reales</li>
+                    <li><span class="hero__number">2+</span> Años de práctica</li>
+                    <li><span class="hero__number">5+</span> Tecnologías</li>
+                </ul>
+            
+            </div>
+
+        </section>
+        <section id="about"></section>
+        <section id="skills"></section>
+        <section id="formation"></section>
+        <section id="projects"></section>
+        <section id="contact"></section>
     </main>
 
     <footer>
